@@ -1,0 +1,12 @@
+C:\Users\yusuf\OneDrive\Masaüstü\Windows Wallet (Final Ödevi)\Windows Wallet (Final Ödevi)\obj\Debug\Windows Wallet (Final Ödevi).csproj.AssemblyReference.cache
+C:\Users\yusuf\OneDrive\Masaüstü\Windows Wallet (Final Ödevi)\Windows Wallet (Final Ödevi)\obj\Debug\Windows_Wallet__Final_Ödevi_.Properties.Resources.resources
+C:\Users\yusuf\OneDrive\Masaüstü\Windows Wallet (Final Ödevi)\Windows Wallet (Final Ödevi)\obj\Debug\Windows Wallet (Final Ödevi).csproj.GenerateResource.cache
+C:\Users\yusuf\OneDrive\Masaüstü\Windows Wallet (Final Ödevi)\Windows Wallet (Final Ödevi)\obj\Debug\Windows Wallet (Final Ödevi).csproj.CoreCompileInputs.cache
+C:\Users\yusuf\OneDrive\Masaüstü\Windows Wallet (Final Ödevi)\Windows Wallet (Final Ödevi)\obj\Debug\Windows_Wallet__Final_Ödevi_.LoginForm.resources
+C:\Users\yusuf\OneDrive\Masaüstü\Windows Wallet (Final Ödevi)\Windows Wallet (Final Ödevi)\obj\Debug\Windows_Wallet__Final_Ödevi_.MainForm.resources
+C:\Users\yusuf\OneDrive\Masaüstü\Windows Wallet (Final Ödevi)\Windows Wallet (Final Ödevi)\bin\Debug\Windows Wallet (Final Ödevi).exe.config
+C:\Users\yusuf\OneDrive\Masaüstü\Windows Wallet (Final Ödevi)\Windows Wallet (Final Ödevi)\bin\Debug\Windows Wallet (Final Ödevi).exe
+C:\Users\yusuf\OneDrive\Masaüstü\Windows Wallet (Final Ödevi)\Windows Wallet (Final Ödevi)\bin\Debug\Windows Wallet (Final Ödevi).pdb
+C:\Users\yusuf\OneDrive\Masaüstü\Windows Wallet (Final Ödevi)\Windows Wallet (Final Ödevi)\obj\Debug\Windows Wallet (Final Ödevi).exe
+C:\Users\yusuf\OneDrive\Masaüstü\Windows Wallet (Final Ödevi)\Windows Wallet (Final Ödevi)\obj\Debug\Windows Wallet (Final Ödevi).pdb
+C:\Users\yusuf\OneDrive\Masaüstü\Windows Wallet (Final Ödevi)\Windows Wallet (Final Ödevi)\obj\Debug\Windows Wallet (Final Ödevi).exe.config
