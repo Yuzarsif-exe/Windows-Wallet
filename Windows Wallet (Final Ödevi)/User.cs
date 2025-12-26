@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Windows_Wallet__Final_Ödevi_
+namespace Windows_Wallet__Final_Ödevi_ //deneme yorumu
 {
     internal class User
     {
