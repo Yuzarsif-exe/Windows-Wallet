@@ -48,17 +48,31 @@ namespace Windows_Wallet__Final_Ödevi_
 
                         if (sonuc != null)
                         {
-                            // --- GİRİŞ BAŞARILI ---
-                            int userId = Convert.ToInt32(sonuc);
-                            MessageBox.Show("Giriş Başarılı! Hoşgeldin Patron.");
+                            if (sonuc != null)
+                            {
+                                // --- GİRİŞ BAŞARILI ---
+                                int userId = Convert.ToInt32(sonuc);
+                                
 
-                            // --- DÜZELTME 2: MainForm'a İsim Gönderiyoruz ---
-                            // Hata: "MainForm(string) gerekli..." diyordu.
-                            // Çözüm: Parantez içine 'kadi' değişkenini ekledik.
-                            MainForm anaForm = new MainForm(kadi);
+                                try
+                                {
+                                    MainForm anaForm = new MainForm(kadi);
 
-                            anaForm.Show();
-                            this.Hide();
+                                    this.Hide();
+
+                                    // --- DEĞİŞİKLİK BURADA ---
+                                    // ShowDialog kullanınca program burada donar. 
+                                    // Eğer MainForm içinde bir hata varsa, buradaki 'catch' bloğuna düşmek ZORUNDA kalır.
+                                    anaForm.ShowDialog();
+
+                                    this.Show(); // MainForm kapatılırsa (çarpıdan), Giriş ekranı geri gelir.
+                                }
+                                catch (Exception hata)
+                                {
+                                    MessageBox.Show("HATA YAKALANDI:\n\n" + hata.ToString(), "Dedektif Modu");
+                                    this.Show(); // Hata verirse giriş ekranını geri aç
+                                }
+                            }
                         }
                         else
                         {
