@@ -10,6 +10,7 @@ using System.Windows.Forms;
 
 namespace Windows_Wallet__Final_Ödevi_
 {
+    
     public partial class MainForm : Form
     {
         string _aktifKullanici;
@@ -22,10 +23,13 @@ namespace Windows_Wallet__Final_Ödevi_
             lblKullanici.Text = "👤 " + _aktifKullanici; // Sol üstteki label
 
             KurulumYap();
-        }
+            PageYukle(new DashboardPage());
 
+        }
+        
         private void KurulumYap()
         {
+
             // Kullanıcı adına tıklayınca açılacak menüyü bağlıyoruz
             lblKullanici.Cursor = Cursors.Hand;
             lblKullanici.Click += LblKullanici_Click;
@@ -40,6 +44,26 @@ namespace Windows_Wallet__Final_Ödevi_
 
             // Dövizleri yükle
             DovizKartlariOlustur();
+        }
+
+        // ---> YENİ EKLENEN 2: Sayfa Değiştirme Fonksiyonu
+        // Bu fonksiyon "Eski sayfayı sil, yeni sayfayı panele yapıştır" işini yapar.
+        public void PageYukle(UserControl page)
+        {
+            pnlContainer.Controls.Clear();       // Sağdaki panelin içini temizle
+            page.Dock = DockStyle.Fill;       // Yeni sayfayı tam ekran yap
+            pnlContainer.Controls.Add(page);     // Panele ekle
+        }
+
+        // ---> YENİ EKLENEN 3: Sol Menü Buton Tıklamaları
+        private void AnaSayfa_Click(object sender, EventArgs e)
+        {
+            PageYukle(new DashboardPage()); // Ana Sayfa'yı çağır
+        }
+
+        private void Islemler_Click(object sender, EventArgs e)
+        {
+            PageYukle(new TransactionsPage()); // İşlemler'i çağır
         }
 
         private void LblKullanici_Click(object sender, EventArgs e)
@@ -72,6 +96,8 @@ namespace Windows_Wallet__Final_Ödevi_
             MessageBox.Show("Gelir Ekleme Formu Açılacak");
             // Buraya GelirEkleForm formunu ShowDialog() ile açacaksın.
         }
+
+        
     }
 }
 
