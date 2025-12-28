@@ -8,7 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace Windows_Wallet__Final_Ödevi_
+namespace Windows_Wallet__Final_Ödevi_ // Burası senin projenin namespace'i ile aynı kalmalı
 {
     public partial class MainForm : Form
     {
@@ -19,24 +19,26 @@ namespace Windows_Wallet__Final_Ödevi_
         {
             InitializeComponent();
             _aktifKullanici = kullaniciAdi;
-            lblKullanici.Text = "👤 " + _aktifKullanici; // Sol üstteki label
+
+            // --- GEÇİCİ OLARAK KAPATILDI (TASARIM GÜNCELLENENE KADAR) ---
+            // lblKullanici henüz senin formunda olmadığı için burası programı patlatıyor.
+            // Tasarımı arkadaşından çekince bu yorumu kaldır.
+            // lblKullanici.Text = "👤 " + _aktifKullanici; 
 
             KurulumYap();
         }
 
         private void KurulumYap()
         {
-            // Kullanıcı adına tıklayınca açılacak menüyü bağlıyoruz
+            // --- GEÇİCİ OLARAK KAPATILDI ---
+            // Bu nesneler henüz formunda yok. Kodun çalışması için susturuyoruz.
+            /*
             lblKullanici.Cursor = Cursors.Hand;
             lblKullanici.Click += LblKullanici_Click;
-
-            // --- ESKİ HATALI KISIM (SİL) ---
-            // contextMenuStrip1.Items["Kullanıcı Değiştir"].Click += ... 
-
-            // --- YENİ DOĞRU KISIM (EKLE) ---
-            // Artık doğrudan ismini kullanıyoruz, hata şansı kalmıyor:
+            
             menuKullaniciDegistir.Click += (s, e) => Application.Restart();
             menuCikis.Click += (s, e) => Application.Exit();
+            */
 
             // Dövizleri yükle
             DovizKartlariOlustur();
@@ -45,15 +47,15 @@ namespace Windows_Wallet__Final_Ödevi_
         private void LblKullanici_Click(object sender, EventArgs e)
         {
             // Label'ın olduğu yerde menüyü aç
-            contextMenuStrip1.Show(lblKullanici, new Point(0, lblKullanici.Height));
+            // contextMenuStrip1.Show(lblKullanici, new Point(0, lblKullanici.Height));
         }
 
         private void DovizKartlariOlustur()
         {
-            // Burası normalde "Döviz Ayarları"ndan seçilenleri getirecek.
-            // Şimdilik manuel ekliyoruz.
             string[] kurlar = { "USD: 34.20 ₺", "EUR: 36.50 ₺", "Gram Altın: 2900 ₺", "BTC: $98.000" };
 
+            // FlowLayoutPanel olmadığı için burası hata vermesin diye yorumda kalsın
+            /*
             foreach (var kur in kurlar)
             {
                 Button btnKur = new Button();
@@ -62,16 +64,15 @@ namespace Windows_Wallet__Final_Ödevi_
                 btnKur.BackColor = Color.White;
                 btnKur.FlatStyle = FlatStyle.Flat;
                 btnKur.FlatAppearance.BorderSize = 0;
-                // Bu butonları alttaki FlowLayoutPanel'e ekliyoruz (Adı flowDoviz olsun)
-                // flowDoviz.Controls.Add(btnKur); 
+                flowDoviz.Controls.Add(btnKur); 
             }
+            */
         }
+
         // Hızlı İşlem Butonları
         private void btnHizliGelir_Click(object sender, EventArgs e)
         {
             MessageBox.Show("Gelir Ekleme Formu Açılacak");
-            // Buraya GelirEkleForm formunu ShowDialog() ile açacaksın.
         }
     }
 }
-

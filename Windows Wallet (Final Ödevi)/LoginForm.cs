@@ -23,15 +23,53 @@ namespace Windows_Wallet__Final_Ödevi_
 
         private void btnLogin_Click_1(object sender, EventArgs e)
         {
-            if (txtUser.Text != "" && txtPass.Text == "1234")
+            string kadi = txtUser.Text.Trim();
+            string sifre = txtPass.Text.Trim();
+
+            if (string.IsNullOrEmpty(kadi) || string.IsNullOrEmpty(sifre))
             {
-                KullaniciAdi = txtUser.Text; // Kullanıcı adını kaydet
-                this.DialogResult = DialogResult.OK; // Program.cs'e "Tamam" sinyali gönder
-                this.Close(); // Formu kapat
+                MessageBox.Show("Lütfen kullanıcı adı ve şifrenizi girin.");
+                return;
             }
-            else
+
+            using (var baglanti = DatabaseHelper.GetConnection())
             {
-                MessageBox.Show("Hatalı kullanıcı adı veya şifre!", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                try
+                {
+                    baglanti.Open();
+                    string sorgu = "SELECT Id FROM Users WHERE Username=@u AND Password=@p";
+
+                    using (var komut = new System.Data.SQLite.SQLiteCommand(sorgu, baglanti))
+                    {
+                        komut.Parameters.AddWithValue("@u", kadi);
+                        komut.Parameters.AddWithValue("@p", sifre);
+
+                        object sonuc = komut.ExecuteScalar();
+
+                        if (sonuc != null)
+                        {
+                            // --- GİRİŞ BAŞARILI ---
+                            int userId = Convert.ToInt32(sonuc);
+                            MessageBox.Show("Giriş Başarılı! Hoşgeldin Patron.");
+
+                            // --- DÜZELTME 2: MainForm'a İsim Gönderiyoruz ---
+                            // Hata: "MainForm(string) gerekli..." diyordu.
+                            // Çözüm: Parantez içine 'kadi' değişkenini ekledik.
+                            MainForm anaForm = new MainForm(kadi);
+
+                            anaForm.Show();
+                            this.Hide();
+                        }
+                        else
+                        {
+                            MessageBox.Show("Kullanıcı adı veya şifre hatalı!", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        }
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Hata: " + ex.Message);
+                }
             }
         }
 
@@ -39,6 +77,18 @@ namespace Windows_Wallet__Final_Ödevi_
         {
             Application.Exit();
         }
+
+        private void linkLabel1_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+            RegisterForm kayit = new RegisterForm();
+
+            this.Hide();             // 1. Önce Giriş formunu gizle
+            kayit.ShowDialog();      // 2. Kayıt formunu aç ve KAPANANA KADAR BURADA BEKLE
+
+            // Kayıt formu kapandığı an kod buradan devam eder:
+            this.Show();             // 3. Giriş formunu tekrar göster
+
+        } 
     }
 }
 

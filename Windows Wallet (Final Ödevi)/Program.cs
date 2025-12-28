@@ -20,11 +20,17 @@ namespace Windows_Wallet__Final_Ödevi_
             // 1. Önce Login Formunu açıyoruz
             LoginForm login = new LoginForm();
 
+            // Veritabanını başlatıyoruz (Tabloları oluşturuyoruz)
+            DatabaseHelper.InitializeDatabase();
+
             // 2. Eğer giriş başarılıysa (DialogResult.OK dönerse)
             if (login.ShowDialog() == DialogResult.OK)
             {
                 // Login'den gelen kullanıcı adını alıyoruz (Public bir property ile)
                 string girisYapanKullanici = login.KullaniciAdi;
+
+                // Veritabanını başlatıyoruz (Tabloları oluşturuyoruz)
+                DatabaseHelper.InitializeDatabase();
 
                 // 3. Ana Formu başlatıyoruz
                 Application.Run(new MainForm(girisYapanKullanici));
