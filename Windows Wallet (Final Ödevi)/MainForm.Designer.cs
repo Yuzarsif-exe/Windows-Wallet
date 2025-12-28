@@ -30,96 +30,118 @@
         {
             this.components = new System.ComponentModel.Container();
             this.pnlMenu = new System.Windows.Forms.Panel();
+            this.Islemler = new System.Windows.Forms.Button();
+            this.AnaSayfa = new System.Windows.Forms.Button();
             this.label1 = new System.Windows.Forms.Label();
-            this.button1 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
             this.pnlHeader = new System.Windows.Forms.Panel();
             this.lblKullanici = new System.Windows.Forms.Label();
             this.pnlContainer = new System.Windows.Forms.Panel();
             this.contextMenuStrip1 = new System.Windows.Forms.ContextMenuStrip(this.components);
             this.menuKullaniciDegistir = new System.Windows.Forms.ToolStripMenuItem();
             this.menuCikis = new System.Windows.Forms.ToolStripMenuItem();
+            this.panel1 = new System.Windows.Forms.Panel();
             this.pnlMenu.SuspendLayout();
             this.pnlHeader.SuspendLayout();
             this.contextMenuStrip1.SuspendLayout();
+            this.panel1.SuspendLayout();
             this.SuspendLayout();
             // 
             // pnlMenu
             // 
-            this.pnlMenu.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(44)))), ((int)(((byte)(62)))), ((int)(((byte)(80)))));
-            this.pnlMenu.Controls.Add(this.button2);
-            this.pnlMenu.Controls.Add(this.button1);
-            this.pnlMenu.Controls.Add(this.label1);
+            this.pnlMenu.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(20)))), ((int)(((byte)(20)))), ((int)(((byte)(20)))));
+            this.pnlMenu.Controls.Add(this.Islemler);
+            this.pnlMenu.Controls.Add(this.panel1);
+            this.pnlMenu.Controls.Add(this.AnaSayfa);
             this.pnlMenu.Dock = System.Windows.Forms.DockStyle.Left;
             this.pnlMenu.Location = new System.Drawing.Point(0, 0);
+            this.pnlMenu.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.pnlMenu.Name = "pnlMenu";
-            this.pnlMenu.Size = new System.Drawing.Size(430, 910);
+            this.pnlMenu.Size = new System.Drawing.Size(242, 581);
             this.pnlMenu.TabIndex = 0;
+            // 
+            // Islemler
+            // 
+            this.Islemler.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(35)))), ((int)(((byte)(35)))), ((int)(((byte)(35)))));
+            this.Islemler.Dock = System.Windows.Forms.DockStyle.Top;
+            this.Islemler.FlatAppearance.BorderSize = 0;
+            this.Islemler.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(160)))), ((int)(((byte)(120)))), ((int)(((byte)(60)))));
+            this.Islemler.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.Islemler.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.Islemler.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(240)))), ((int)(((byte)(240)))));
+            this.Islemler.Location = new System.Drawing.Point(0, 34);
+            this.Islemler.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.Islemler.Name = "Islemler";
+            this.Islemler.Size = new System.Drawing.Size(242, 34);
+            this.Islemler.TabIndex = 2;
+            this.Islemler.Text = "İşlemler";
+            this.Islemler.UseVisualStyleBackColor = false;
+            this.Islemler.Click += new System.EventHandler(this.Islemler_Click);
+            // 
+            // AnaSayfa
+            // 
+            this.AnaSayfa.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(35)))), ((int)(((byte)(35)))), ((int)(((byte)(35)))));
+            this.AnaSayfa.Dock = System.Windows.Forms.DockStyle.Top;
+            this.AnaSayfa.FlatAppearance.BorderSize = 0;
+            this.AnaSayfa.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(160)))), ((int)(((byte)(120)))), ((int)(((byte)(60)))));
+            this.AnaSayfa.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.AnaSayfa.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.AnaSayfa.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(240)))), ((int)(((byte)(240)))));
+            this.AnaSayfa.Location = new System.Drawing.Point(0, 0);
+            this.AnaSayfa.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.AnaSayfa.Name = "AnaSayfa";
+            this.AnaSayfa.Size = new System.Drawing.Size(242, 34);
+            this.AnaSayfa.TabIndex = 1;
+            this.AnaSayfa.Text = "Ana Sayfa";
+            this.AnaSayfa.UseVisualStyleBackColor = false;
+            this.AnaSayfa.Click += new System.EventHandler(this.AnaSayfa_Click);
             // 
             // label1
             // 
-            this.label1.AutoSize = true;
-            this.label1.BackColor = System.Drawing.Color.LightSlateGray;
-            this.label1.Font = new System.Drawing.Font("Palatino Linotype", 20F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(-14, 829);
+            this.label1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(35)))), ((int)(((byte)(35)))), ((int)(((byte)(35)))));
+            this.label1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.label1.Font = new System.Drawing.Font("Palatino Linotype", 17F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(160)))), ((int)(((byte)(120)))), ((int)(((byte)(60)))));
+            this.label1.Location = new System.Drawing.Point(0, 0);
+            this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(462, 81);
+            this.label1.Size = new System.Drawing.Size(242, 49);
             this.label1.TabIndex = 0;
             this.label1.Text = " WIN WALLET ";
-            // 
-            // button1
-            // 
-            this.button1.BackColor = System.Drawing.Color.LightSlateGray;
-            this.button1.Dock = System.Windows.Forms.DockStyle.Top;
-            this.button1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.button1.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.button1.Location = new System.Drawing.Point(0, 0);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(430, 61);
-            this.button1.TabIndex = 1;
-            this.button1.Text = "Ana Sayfa";
-            this.button1.UseVisualStyleBackColor = false;
-            // 
-            // button2
-            // 
-            this.button2.BackColor = System.Drawing.Color.LightSlateGray;
-            this.button2.Dock = System.Windows.Forms.DockStyle.Top;
-            this.button2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.button2.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.button2.Location = new System.Drawing.Point(0, 61);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(430, 61);
-            this.button2.TabIndex = 2;
-            this.button2.Text = "İşlemler";
-            this.button2.UseVisualStyleBackColor = false;
+            this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // pnlHeader
             // 
-            this.pnlHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(236)))), ((int)(((byte)(240)))), ((int)(((byte)(241)))));
+            this.pnlHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(230)))), ((int)(((byte)(230)))), ((int)(((byte)(230)))));
             this.pnlHeader.Controls.Add(this.lblKullanici);
             this.pnlHeader.Dock = System.Windows.Forms.DockStyle.Top;
-            this.pnlHeader.Location = new System.Drawing.Point(430, 0);
+            this.pnlHeader.Location = new System.Drawing.Point(242, 0);
+            this.pnlHeader.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.pnlHeader.Name = "pnlHeader";
-            this.pnlHeader.Size = new System.Drawing.Size(938, 62);
+            this.pnlHeader.Size = new System.Drawing.Size(909, 34);
             this.pnlHeader.TabIndex = 1;
             // 
             // lblKullanici
             // 
+            this.lblKullanici.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.lblKullanici.AutoSize = true;
-            this.lblKullanici.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.lblKullanici.Location = new System.Drawing.Point(781, 9);
+            this.lblKullanici.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(230)))), ((int)(((byte)(230)))), ((int)(((byte)(230)))));
+            this.lblKullanici.Font = new System.Drawing.Font("Segoe UI", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.lblKullanici.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(40)))), ((int)(((byte)(40)))));
+            this.lblKullanici.Location = new System.Drawing.Point(774, 5);
+            this.lblKullanici.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblKullanici.Name = "lblKullanici";
-            this.lblKullanici.Size = new System.Drawing.Size(145, 32);
+            this.lblKullanici.Size = new System.Drawing.Size(119, 25);
             this.lblKullanici.TabIndex = 0;
             this.lblKullanici.Text = "Kullanıcı Adı";
             // 
             // pnlContainer
             // 
-            this.pnlContainer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(236)))), ((int)(((byte)(240)))), ((int)(((byte)(241)))));
+            this.pnlContainer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(230)))), ((int)(((byte)(230)))), ((int)(((byte)(230)))));
             this.pnlContainer.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlContainer.Location = new System.Drawing.Point(430, 62);
+            this.pnlContainer.Location = new System.Drawing.Point(242, 34);
+            this.pnlContainer.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.pnlContainer.Name = "pnlContainer";
-            this.pnlContainer.Size = new System.Drawing.Size(938, 848);
+            this.pnlContainer.Size = new System.Drawing.Size(909, 547);
             this.pnlContainer.TabIndex = 2;
             // 
             // contextMenuStrip1
@@ -129,38 +151,48 @@
             this.menuKullaniciDegistir,
             this.menuCikis});
             this.contextMenuStrip1.Name = "contextMenuStrip1";
-            this.contextMenuStrip1.Size = new System.Drawing.Size(331, 142);
+            this.contextMenuStrip1.Size = new System.Drawing.Size(191, 52);
             // 
             // menuKullaniciDegistir
             // 
             this.menuKullaniciDegistir.Name = "menuKullaniciDegistir";
-            this.menuKullaniciDegistir.Size = new System.Drawing.Size(330, 44);
+            this.menuKullaniciDegistir.Size = new System.Drawing.Size(190, 24);
             this.menuKullaniciDegistir.Text = "Kullanıcı Değiştir";
             // 
             // menuCikis
             // 
             this.menuCikis.Name = "menuCikis";
-            this.menuCikis.Size = new System.Drawing.Size(330, 44);
+            this.menuCikis.Size = new System.Drawing.Size(190, 24);
             this.menuCikis.Text = "Çıkış";
+            // 
+            // panel1
+            // 
+            this.panel1.Controls.Add(this.label1);
+            this.panel1.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.panel1.Location = new System.Drawing.Point(0, 532);
+            this.panel1.Name = "panel1";
+            this.panel1.Size = new System.Drawing.Size(242, 49);
+            this.panel1.TabIndex = 0;
             // 
             // MainForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(14F, 29F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Gainsboro;
-            this.ClientSize = new System.Drawing.Size(1368, 910);
+            this.ClientSize = new System.Drawing.Size(1151, 581);
             this.Controls.Add(this.pnlContainer);
             this.Controls.Add(this.pnlHeader);
             this.Controls.Add(this.pnlMenu);
+            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.Name = "MainForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Form1";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.pnlMenu.ResumeLayout(false);
-            this.pnlMenu.PerformLayout();
             this.pnlHeader.ResumeLayout(false);
             this.pnlHeader.PerformLayout();
             this.contextMenuStrip1.ResumeLayout(false);
+            this.panel1.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -169,14 +201,15 @@
 
         private System.Windows.Forms.Panel pnlMenu;
         private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.Button button2;
+        private System.Windows.Forms.Button AnaSayfa;
+        private System.Windows.Forms.Button Islemler;
         private System.Windows.Forms.Panel pnlHeader;
         private System.Windows.Forms.Label lblKullanici;
         private System.Windows.Forms.Panel pnlContainer;
         private System.Windows.Forms.ContextMenuStrip contextMenuStrip1;
         private System.Windows.Forms.ToolStripMenuItem menuKullaniciDegistir;
         private System.Windows.Forms.ToolStripMenuItem menuCikis;
+        private System.Windows.Forms.Panel panel1;
     }
 }
 
